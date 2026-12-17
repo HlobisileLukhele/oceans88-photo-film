@@ -78,7 +78,7 @@ var PRICING = [
       { name: 'Couples and engagement', rows: [['Mini', '45 min, 15 edited photos', 'R900'], ['Standard', '1.5 hrs, 30 edited photos', 'R1,500'], ['Engagement + save-the-date', '2 hrs, 2 locations, 40 edited photos', 'R2,200']] },
       { name: 'Family', rows: [['Mini', '45 min, up to 5 people, 15 edited photos', 'R1,000'], ['Standard', '1.5 hrs, up to 8 people, 30 edited photos', 'R1,700'], ['Extended family', '2 hrs, up to 15 people, 40 edited photos', 'R2,500']] },
       { name: 'Maternity', rows: [['Mini', '45 min, 12 edited photos', 'R1,000'], ['Standard', '1.5 hrs, 2 outfits, partner included, 25 edited photos', 'R1,800']] },
-      { name: 'Newborn and baby', rows: [['Newborn lifestyle (in-home)', '1.5 hrs, 20 edited photos', 'R1,800'], ['Cake smash / first birthday', '1 hr, client supplies cake and props, 20 edited photos', 'R1,500'], ['Cake smash with styled backdrop', '1.5 hrs, backdrop set-up, 25 edited photos', 'R2,000']] },
+      { name: 'Newborn and baby', rows: [['Newborn lifestyle (in-home)', '1.5 hrs, 20 edited photos', 'R1,800']] },
       { name: 'Matric farewell', rows: [['Individual or couple', '1 hr, 15 edited photos', 'R900'], ['Group (up to 6)', '1.5 hrs, 25 edited photos', 'R1,500']] },
       { name: 'Graduation', rows: [['Solo', '45 min, 12 edited photos', 'R800'], ['With family', '1 hr, up to 8 people, 20 edited photos', 'R1,300']] },
       { name: 'Model and influencer portfolio', rows: [['Starter', '2 hrs, 2 looks, 25 edited photos', 'R1,600'], ['Premium', '3 hrs, 3 looks, 2 locations, 40 edited photos', 'R2,500']] },
@@ -99,7 +99,6 @@ var PRICING = [
     em: 'Priced by the hours we cover.',
     intro: 'Most events are priced by coverage time. Video is a short highlight reel unless stated.',
     table: { cols: ['Coverage', 'Photo', 'Video', 'Photo + video'], rows: [
-      ['Birthday / kids party', '2 hrs', 'R1,800', 'R2,200', 'R3,200'],
       ['Baby shower, bridal shower, gender reveal', '2 hrs', 'R1,800', 'R2,200', 'R3,200'],
       ['Corporate event, launch, awards', 'Half day (4 hrs)', 'R3,500', 'R4,500', 'R6,000'],
       ['Corporate event, conference, expo', 'Full day (8 hrs)', 'R5,500', 'R7,500', 'R9,500'],
